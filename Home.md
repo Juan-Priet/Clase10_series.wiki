@@ -1,4 +1,4 @@
 Welcome to the Clase10_series wiki!
 
 
-![](https://app.genmymodel.com/api/projects/_GZOowPnOEe2JlLbgf0QSMg/diagrams/_GZPP0vnOEe2JlLbgf0QSMg/svg)
+![class-diagram](https://github.com/Juan-Priet/Clase10_series/assets/134459289/4da46174-e8fd-4198-a786-255efc225640)
